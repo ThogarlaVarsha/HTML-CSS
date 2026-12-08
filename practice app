@@ -1,0 +1,364 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnHub - Practice App</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fb;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: #263b80;
+            color: white;
+        }
+
+        nav h2 {
+            font-size: 25px;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #b9c7ff;
+        }
+
+        /* Home Section */
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 80px 8%;
+            gap: 30px;
+        }
+
+        .hero-content {
+            flex: 1;
+        }
+
+        .hero-content h1 {
+            font-size: 42px;
+            color: #263b80;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            color: #555;
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .hero-content a {
+            display: inline-block;
+            background: #263b80;
+            color: white;
+            padding: 13px 25px;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .hero-image {
+            flex: 1;
+            height: 280px;
+            background: #c9d4ff;
+            border-radius: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 30px;
+            color: #263b80;
+        }
+
+        /* Features */
+        .features {
+            padding: 40px 8%;
+            text-align: center;
+        }
+
+        .features h2 {
+            margin-bottom: 30px;
+            color: #263b80;
+        }
+
+        .feature-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            flex: 1 1 200px;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ddd;
+        }
+
+        .card h3 {
+            margin-bottom: 12px;
+            color: #263b80;
+        }
+
+        /* Courses List */
+        .courses {
+            padding: 60px 8%;
+            background: #e9edff;
+        }
+
+        .courses h2 {
+            text-align: center;
+            color: #263b80;
+            margin-bottom: 15px;
+        }
+
+        .description {
+            text-align: center;
+            color: #555;
+            margin-bottom: 35px;
+        }
+
+        .course-list {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .course {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ddd;
+        }
+
+        .course-info {
+            flex: 1;
+        }
+
+        .course h3 {
+            color: #263b80;
+            margin-bottom: 10px;
+        }
+
+        .course p {
+            color: #666;
+            line-height: 1.5;
+        }
+
+        .course button {
+            padding: 12px 22px;
+            background: #263b80;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .course button:hover {
+            background: #172b60;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #263b80;
+            color: white;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 600px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding: 40px 20px;
+            }
+
+            .hero-content h1 {
+                font-size: 30px;
+            }
+
+            .hero-image {
+                width: 100%;
+                height: 200px;
+            }
+
+            .features {
+                padding: 30px 20px;
+            }
+
+            .feature-container {
+                flex-direction: column;
+            }
+
+            .courses {
+                padding: 40px 20px;
+            }
+
+            .course {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .course button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>LearnHub</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#features">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Page -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <h1>Welcome to LearnHub</h1>
+
+            <p>
+                Learn new skills, explore different courses
+                and improve your knowledge with LearnHub.
+            </p>
+
+            <a href="#courses">Explore Courses</a>
+        </div>
+
+        <div class="hero-image">
+            Start Learning!
+        </div>
+
+    </section>
+
+    <!-- Features -->
+    <section class="features" id="features">
+
+        <h2>Why Choose Us?</h2>
+
+        <div class="feature-container">
+
+            <div class="card">
+                <h3>Easy Learning</h3>
+                <p>Learn concepts in a simple way.</p>
+            </div>
+
+            <div class="card">
+                <h3>Expert Courses</h3>
+                <p>Explore useful technical courses.</p>
+            </div>
+
+            <div class="card">
+                <h3>Improve Skills</h3>
+                <p>Develop your knowledge and skills.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Courses List Page -->
+    <section class="courses" id="courses">
+
+        <h2>Available Courses</h2>
+
+        <p class="description">
+            Explore our courses and start learning today.
+        </p>
+
+        <div class="course-list">
+
+            <div class="course">
+                <div class="course-info">
+                    <h3>Python Programming</h3>
+                    <p>Learn Python basics, loops, functions and OOP concepts.</p>
+                </div>
+                <button>View Course</button>
+            </div>
+
+            <div class="course">
+                <div class="course-info">
+                    <h3>Java Programming</h3>
+                    <p>Learn Java fundamentals and object-oriented programming.</p>
+                </div>
+                <button>View Course</button>
+            </div>
+
+            <div class="course">
+                <div class="course-info">
+                    <h3>Web Development</h3>
+                    <p>Learn HTML, CSS, JavaScript and responsive web design.</p>
+                </div>
+                <button>View Course</button>
+            </div>
+
+            <div class="course">
+                <div class="course-info">
+                    <h3>SQL Database</h3>
+                    <p>Learn database concepts, queries and table operations.</p>
+                </div>
+                <button>View Course</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 LearnHub. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
